@@ -1,0 +1,1 @@
+![show_output](https://github.com/dabbrata/BMI-Calculator/blob/main/interface_images/output.jpg)
