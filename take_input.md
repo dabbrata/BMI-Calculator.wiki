@@ -1,0 +1,1 @@
+![take_input](https://github.com/dabbrata/BMI-Calculator/blob/main/interface_images/input.jpg)
